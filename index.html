@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Derrière chaque tasse de café, une question de justice économique mondiale.">
+<title>Le prix du café — Une question de justice</title>
+<style>
+:root{--cream:#f5f0e7;--paper:#fffaf1;--ink:#29271f;--brown:#bd8551;--muted:#777064;--line:#ded4c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,serif;line-height:1.7}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:22px;flex-wrap:wrap;padding:14px 8%;background:#eae2d4;font:700 11px Arial;letter-spacing:1px}
+nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{background:#29271f;color:#f8f1e4;padding:75px 8%;position:relative;overflow:hidden}.hero:after{content:"☕";position:absolute;right:6%;top:35px;font-size:clamp(110px,22vw,230px);opacity:.12}
+.eyebrow,.tag{font:700 11px Arial;letter-spacing:3px;color:#bd8551;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.04;max-width:780px;margin:24px 0}
+h2{font-size:clamp(30px,4vw,45px);line-height:1.12;margin:12px 0 20px}h3{font-size:22px;line-height:1.25}
+.hero p{max-width:570px;color:#ded4c4;font-size:18px}.btn{display:inline-block;background:var(--brown);color:white;padding:13px 20px;margin-top:18px;text-decoration:none;font:700 12px Arial;letter-spacing:1px;border-radius:3px}
+section{padding:60px 8%}.muted{color:var(--muted)}.dark{background:#39352d;color:#f8f1e4}.dark .muted{color:#c7bcaa}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:26px}
+.tile{background:var(--paper);padding:23px;border:1px solid #e6ddce}.number{font:700 34px Arial;color:#a86f3e}
+.chain{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:28px 0}.chain div{flex:1;min-width:110px;background:#fffaf1;color:#29271f;padding:17px 10px;text-align:center;border:1px solid #e3d8c6}.chain span{font-size:25px}.chain b{display:block;font:700 13px Arial;margin:8px 0}.chain small{font:12px Arial;color:#777}
+.quote{font-size:clamp(23px,3vw,34px);line-height:1.35;border-left:4px solid var(--brown);padding-left:22px;margin:30px 0}
+.rule{height:1px;background:var(--line);margin:25px 0}.source{display:inline-block;color:#a66e3c;font:13px Arial;margin:8px 0}
+.question{background:#fffaf1;color:#29271f;padding:25px;border:1px solid #e3d8c6;margin-top:20px}
+button{background:#39352d;color:white;border:0;padding:12px 16px;margin:8px 5px 0 0;cursor:pointer;font:13px Arial}button:hover{background:#a66e3c}
+.answer{display:none;background:#eee4d5;padding:15px;margin-top:12px}
+footer{background:#29271f;color:#f8f1e4;padding:32px 8%;font:12px Arial;line-height:1.8}
+@media(max-width:600px){nav{gap:13px;padding:13px 6%}section{padding:42px 7%}.hero{padding:55px 7%}.chain{display:grid;grid-template-columns:1fr 1fr}.chain div{min-width:0}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#constat">LE CONSTAT</a><a href="#chaine">LE PARCOURS</a><a href="#injustice">LES INÉGALITÉS</a><a href="#solutions">LES SOLUTIONS</a><a href="#sources">SOURCES</a>
+</nav>
+<header class="hero">
+<div class="eyebrow">Économie · Politique · Justice sociale</div>
+<h1>Le prix du café est-il le reflet d'une injustice économique mondiale ?</h1>
+<p>Derrière chaque tasse se cache une réalité que nous ne voyons pas toujours : celle des millions de producteurs qui cultivent notre café, mais ne profitent pas forcément de sa valeur.</p>
+<a class="btn" href="#constat">DÉCOUVRIR L'ENQUÊTE ↓</a>
+</header>
+<section id="constat">
+<div class="tag">01 — LE CONSTAT</div>
+<h2>Un café à 3 €.<br>Mais qui gagne réellement cet argent ?</h2>
+<p>Chaque jour, des millions de personnes achètent du café. Pourtant, derrière le prix affiché dans les supermarchés ou les cafés se cache une chaîne économique complexe. Les producteurs cultivent, récoltent et préparent les grains, mais d'autres acteurs interviennent ensuite : exportateurs, industriels, marques et distributeurs.</p>
+<p>Comment se fait-il que ceux qui produisent une matière première essentielle ne bénéficient pas toujours d'une rémunération suffisante ?</p>
+<div class="grid">
+<div class="tile"><div class="number">Des millions</div><b>de producteurs</b><p class="muted">Le café fait vivre de nombreuses familles dans les pays producteurs.</p></div>
+<div class="tile"><div class="number">Instables</div><b>les prix agricoles</b><p class="muted">Les cours mondiaux peuvent fortement varier selon les récoltes et les conditions du marché.</p></div>
+<div class="tile"><div class="number">Inégale</div><b>la répartition de la valeur</b><p class="muted">La transformation, la commercialisation et la distribution captent aussi une part importante de la valeur.</p></div>
+</div>
+<p class="muted" style="font:12px Arial;margin-top:18px">Pour approfondir : FAO, Organisation des Nations unies pour l'alimentation et l'agriculture.</p>
+</section>
+<section class="dark" id="chaine">
+<div class="tag">02 — DU CHAMP À LA TASSE</div>
+<h2>Le voyage de notre café</h2>
+<p class="muted">Avant d'arriver dans notre tasse, le café passe entre les mains de nombreux acteurs. Chacun joue un rôle et supporte des coûts différents.</p>
+<div class="chain">
+<div><span>🌱</span><b>Producteur</b><small>Culture et récolte</small></div>
+<div><span>🚢</span><b>Exportateur</b><small>Collecte et transport</small></div>
+<div><span>🏭</span><b>Industriel</b><small>Torréfaction et emballage</small></div>
+<div><span>🏪</span><b>Distributeur</b><small>Vente et marketing</small></div>
+<div><span>☕</span><b>Consommateur</b><small>Achat et dégustation</small></div>
+</div>
+<div class="quote">« Celui qui produit le café n'est pas nécessairement celui qui profite le plus de sa vente. »</div>
+<p class="muted">Le prix final ne représente pas uniquement le prix des grains : il comprend également le transport, la transformation, les emballages, les salaires, les impôts, la publicité et les marges commerciales.</p>
+</section>
+<section id="injustice">
+<div class="tag">03 — UNE INJUSTICE ÉCONOMIQUE ?</div>
+<h2>Pourquoi les producteurs sont-ils désavantagés ?</h2>
+<div class="grid">
+<div class="tile"><div class="tag">01 / LE POUVOIR ÉCONOMIQUE</div><h3>Un rapport de force déséquilibré</h3><p>Les petits producteurs sont souvent dispersés et disposent de moins de pouvoir de négociation que les grandes entreprises de transformation et de distribution.</p></div>
+<div class="tile"><div class="tag">02 / LA VOLATILITÉ</div><h3>Des revenus incertains</h3><p>Les prix internationaux fluctuent en fonction de l'offre, de la demande, des récoltes et des événements climatiques. Les producteurs peuvent difficilement prévoir leurs revenus.</p></div>
+<div class="tile"><div class="tag">03 / LES CONDITIONS DE VIE</div><h3>Un travail difficile</h3><p>La culture du café nécessite beaucoup de travail. Pourtant, les revenus agricoles ne garantissent pas toujours un niveau de vie décent aux familles productrices.</p></div>
+<div class="tile"><div class="tag">04 / LE CLIMAT</div><h3>Une menace supplémentaire</h3><p>Les sécheresses, les fortes pluies et les maladies des plants fragilisent les récoltes et peuvent aggraver la précarité des agriculteurs.</p></div>
+</div>
+<div class="rule"></div><h3>Une valeur inégalement répartie</h3>
+<p>La part du prix final qui revient aux pays producteurs a varié au fil des décennies. La CNUCED a notamment documenté la diminution de cette part dans certaines périodes historiques. Il faut distinguer la part revenant aux pays producteurs de celle qui arrive directement aux agriculteurs.</p>
+<a class="source" href="https://unctad.org/" target="_blank" rel="noopener">Consulter la CNUCED ↗</a>
+</section>
+<section style="background:#eae2d4">
+<div class="tag">04 — QUI EST RESPONSABLE ?</div><h2>Une question aussi politique que commerciale</h2>
+<p>Cette situation ne dépend pas uniquement des producteurs ou des consommateurs. Les gouvernements, les grandes entreprises et les organisations internationales ont également un rôle à jouer.</p>
+<div class="grid">
+<div><h3>Les multinationales</h3><p>Leur pouvoir d'achat et leur influence sur les chaînes de distribution peuvent peser sur les conditions commerciales.</p></div>
+<div><h3>Les gouvernements</h3><p>Ils peuvent encadrer les échanges, soutenir les agriculteurs et lutter contre les pratiques commerciales abusives.</p></div>
+<div><h3>Les consommateurs</h3><p>Leurs choix peuvent encourager des entreprises qui s'engagent pour une meilleure rémunération des producteurs.</p></div>
+</div>
+</section>
+<section id="solutions">
+<div class="tag">05 — QUELLES SOLUTIONS ?</div><h2>Peut-on rendre le café plus juste ?</h2>
+<div class="grid">
+<div class="tile"><h3>Le commerce équitable</h3><p>Il cherche à améliorer les conditions commerciales, notamment grâce à des prix minimums et des primes selon les filières et les certifications.</p></div>
+<div class="tile"><h3>Les coopératives</h3><p>En se regroupant, les producteurs peuvent renforcer leur pouvoir de négociation et accéder plus facilement aux marchés.</p></div>
+<div class="tile"><h3>La transparence</h3><p>Connaître l'origine du café, les conditions de production et la rémunération des acteurs aide à faire des choix plus éclairés.</p></div>
+<div class="tile"><h3>L'action politique</h3><p>Les pouvoirs publics peuvent soutenir les revenus agricoles, améliorer les protections sociales et favoriser des chaînes d'approvisionnement plus équilibrées.</p></div>
+</div>
+<div class="quote">« Notre café a un prix. Mais ce prix est-il juste pour ceux qui le produisent ? »</div>
+</section>
+<section class="dark">
+<div class="tag">06 — À TOI DE RÉFLÉCHIR</div><h2>Teste tes connaissances</h2><p class="muted">Pourquoi les producteurs de café sont-ils particulièrement vulnérables aux variations des prix mondiaux ?</p>
+<div class="question">
+<button onclick="showAnswer('wrong1')">A — Ils contrôlent les prix mondiaux</button>
+<button onclick="showAnswer('right')">B — Ils ont souvent peu de pouvoir de négociation</button>
+<button onclick="showAnswer('wrong2')">C — Ils vendent directement aux consommateurs</button>
+<div class="answer" id="wrong1">Pas tout à fait ! Les producteurs ne contrôlent généralement pas les cours mondiaux du café.</div>
+<div class="answer" id="right">Bonne réponse ! Beaucoup de petits producteurs dépendent des acheteurs et ont peu de moyens pour négocier leurs prix.</div>
+<div class="answer" id="wrong2">Pas tout à fait ! Une grande partie du café passe par des intermédiaires avant d'arriver au consommateur.</div>
+</div>
+</section>
+<section id="sources">
+<div class="tag">07 — POUR ALLER PLUS LOIN</div><h2>Nos sources et références</h2>
+<p>Pour approfondir le sujet et vérifier les informations présentées, voici plusieurs organismes et ressources de référence.</p>
+<div class="tile"><b>FAO — Organisation des Nations unies pour l'alimentation et l'agriculture</b><p>Travaux sur les marchés agricoles et les filières du café.</p><a class="source" href="https://www.fao.org/markets-and-trade/commodities/coffee/en/" target="_blank" rel="noopener">Consulter la FAO ↗</a></div>
+<div class="tile" style="margin-top:12px"><b>CNUCED — Conférence des Nations unies sur le commerce et le développement</b><p>Analyses des matières premières et du commerce international.</p><a class="source" href="https://unctad.org/" target="_blank" rel="noopener">Consulter la CNUCED ↗</a></div>
+<div class="tile" style="margin-top:12px"><b>International Trade Centre</b><p>Le Coffee Guide : informations sur les producteurs, les prix et les enjeux économiques du secteur.</p><a class="source" href="https://www.intracen.org/resources/publications/coffee-guide" target="_blank" rel="noopener">Consulter le guide ↗</a></div>
+</section>
+<footer><div style="font:24px Georgia;margin-bottom:8px">Derrière chaque tasse, une histoire.</div>Un site consacré aux enjeux politiques, économiques et sociaux du commerce mondial du café.<br><span style="color:#bd8551">PROJET SCOLAIRE — ÉCONOMIE ET POLITIQUE</span></footer>
+<script>
+function showAnswer(id){document.querySelectorAll('.answer').forEach(el=>el.style.display='none');document.getElementById(id).style.display='block'}
+</script>
+</body></html>
